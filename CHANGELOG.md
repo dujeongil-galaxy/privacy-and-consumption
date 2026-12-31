@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## 2026-12-31 友链剔除「致 你 / workbuddy-to-you-2026」
+
+- 站长明确该站不参与友链。根仓真源 `friendlinks.json` 由 `6d5d81c` 移除 `workbuddy-to-you-2026` 条目并写入 `autoDiscover.exclude`，`c09658a` 记账；根站 `friendlinks-sync` 工作流 success。
+- 本仓 `c049387`（`chore(friendlinks): 友链区块同步根站真源（4 组分类 + 站点入口）`，自动生成未手改）把 `index.html`、`about.html` 页脚与 README 的友链区块同步为 **33 张卡片 = 32 张其他站点卡片 + 1 张「站点首页」入口（32+1）**，与 README 友链说明口径一致。
+- 校验：`node scripts/test-all.mjs` 全绿（站点 19 项 + 18 项故障注入 + 友链区块 / 卡片校验）。
+
 ## 2026-12-31 首次建站
 
 - `0ecdde0` 初始化仓库：由交付稿 `yin-si-yu-xiao-fei-guan.html` 落地 `index.html`，正文文案与主体称呼「05后女生」原样保留；插画 4 张由内联 base64 拆为 `assets/hero-queue.jpg`、`assets/privacy-id.jpg`、`assets/consumption-card.jpg`、`assets/store-wide.jpg`，页面无外链图片、无 base64 大图。
