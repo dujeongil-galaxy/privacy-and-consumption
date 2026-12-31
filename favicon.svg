@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="05后女生的隐私与消费观">
+  <rect width="64" height="64" rx="14" fill="#1e2a4a"/>
+  <rect x="13" y="17" width="38" height="27" rx="4" fill="#fffdf7"/>
+  <circle cx="23" cy="27" r="4" fill="#c98a2d"/>
+  <rect x="31" y="23.5" width="15" height="3.4" rx="1.7" fill="#b03a3a"/>
+  <rect x="31" y="29.5" width="10" height="3.4" rx="1.7" fill="#1d2433" opacity=".55"/>
+  <rect x="19" y="37" width="26" height="3" rx="1.5" fill="#1d2433" opacity=".3"/>
+  <rect x="18" y="48" width="28" height="4" rx="2" fill="#e0aa52"/>
+</svg>

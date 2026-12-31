@@ -1,0 +1,8 @@
+#!/bin/sh
+# 推前全量校验：任一步判红直接拒绝推送。
+# 禁止 `git push --no-verify` 绕过，禁止推完再补验。
+echo "[pre-push] node scripts/test-all.mjs"
+node scripts/test-all.mjs || {
+  echo "[pre-push] 校验未通过，已阻止推送。" >&2
+  exit 1
+}

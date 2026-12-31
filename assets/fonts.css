@@ -1,0 +1,7 @@
+/* Noto Serif SC / Noto Sans SC 字符子集自托管（仅本站用到的字形），Google Fonts text= 子集下载后本地化 */
+@font-face{font-family:'Noto Sans SC';font-style:normal;font-weight:/;font-display:swap;src:url('./fonts/noto-sans-sc-400.woff2') format('woff2')}
+@font-face{font-family:'Noto Sans SC';font-style:normal;font-weight:/;font-display:swap;src:url('./fonts/noto-sans-sc-500.woff2') format('woff2')}
+@font-face{font-family:'Noto Sans SC';font-style:normal;font-weight:/;font-display:swap;src:url('./fonts/noto-sans-sc-700.woff2') format('woff2')}
+@font-face{font-family:'Noto Serif SC';font-style:normal;font-weight:/;font-display:swap;src:url('./fonts/noto-serif-sc-600.woff2') format('woff2')}
+@font-face{font-family:'Noto Serif SC';font-style:normal;font-weight:/;font-display:swap;src:url('./fonts/noto-serif-sc-800.woff2') format('woff2')}
+@font-face{font-family:'Noto Serif SC';font-style:normal;font-weight:/;font-display:swap;src:url('./fonts/noto-serif-sc-900.woff2') format('woff2')}
