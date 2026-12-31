@@ -9,6 +9,7 @@
 - `ed9b296` `fix(seo): og:title 改为站点名「05后女生的隐私与消费观」`，便于根站自动收录时取到干净站名。
 - `8f86156` 根站真源分发提交（`chore(friendlinks): 友链区块同步根站真源（4 组分类 + 站点入口）`）：向 `index.html`、`about.html` 页脚与 README 写入 34 张卡片（含建站时 32 个既有站点、同日自动收录的 1 个新站、1 张站点入口卡），同步提交不刷新根站真源里的更新日期。
 - 新增校验：`scripts/verify-site.mjs`（19 项 + 18 项故障注入）、`scripts/verify-friendlinks.mjs`、`scripts/verify-friend-cards.mjs`、`scripts/test-all.mjs`、`.githooks/pre-push`、`.github/workflows/verify.yml`。
+- `aa24e0f` 接入 GitHub Actions 全量校验（verify 工作流 success）与 LF 行尾约定 `.gitattributes`；本地 `core.hooksPath=.githooks` 生效，推送经 pre-push 全量校验放行（未用 `--no-verify`）。
 
 ## 2026-12-31 根站真源收录
 
