@@ -237,7 +237,7 @@ function runChecks(html, aboutHtml, opts = {}) {
       assert(block.includes('id="friend-links"'), `${label} 区块缺少 #friend-links`);
       assert(block.includes('fl-grid'), `${label} 区块缺少 fl-grid`);
       const cards = [...block.matchAll(/<a class="fl-card"[^>]*>/g)];
-      assert(cards.length >= 33, `${label} 卡片数 ${cards.length}，要求 ≥33（32 站点 + 1 站点入口）`);
+      assert(cards.length >= 33, `${label} 卡片数 ${cards.length}，要求 ≥33（建站时 32 个既有站点 + 站点入口；后续新站只会增加）`);
       const bad = cards.filter((c) => !/target="_blank"/.test(c[0]) || !/rel="noopener/.test(c[0]));
       assert(bad.length === 0, `${label} ${bad.length} 张卡片缺少 target="_blank" 或 rel="noopener"`);
       const home = [...block.matchAll(/<a class="fl-card" href="(https:\/\/dujeongil-galaxy\.github\.io\/)"[^>]*>/g)];
@@ -251,7 +251,7 @@ function runChecks(html, aboutHtml, opts = {}) {
     }
     const m = htmlSrc.match(/<!-- FLN-CARDS:START -->([\s\S]*?)<!-- FLN-CARDS:END -->/)[1];
     const n = [...m.matchAll(/<a class="fl-card"/g)].length;
-    return `index/about 各 ${n} 张卡片（32 站点 + 1 站点入口）`;
+    return `index/about 各 ${n} 张卡片（其他站点卡片 + 1 张站点入口）`;
   });
 
   check('about.html 内容完整', () => {
@@ -339,7 +339,7 @@ function main() {
 /* 故障注入：每条规则都要能被变异体判红 */
 function runSelftest(html, about) {
   const mutations = [
-    ['标题被改', 'index', html.replace(TITLE, TITLE + '（改）'), '页面标题'],
+    ['标题被改', 'index', html.replace('<title>' + TITLE + '</title>', '<title>' + TITLE + '（改）</title>'), '页面标题'],
     ['description 被删', 'index', html.replace(/<meta\s+name="description"[^>]*>/i, ''), 'meta description（150~160 字）'],
     ['description 过短', 'index', html.replace(/(<meta\s+name="description"\s+content=")[^"]*(")/i, '$1写给05后女生：隐私与消费观。$2'), 'meta description（150~160 字）'],
     ['canonical 被改', 'index', html.replace(`rel="canonical" href="${SITE}"`, 'rel="canonical" href="https://example.com/"'), 'canonical（首页 + 关于页）'],
