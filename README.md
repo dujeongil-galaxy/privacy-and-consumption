@@ -115,6 +115,7 @@ node scripts/test-all.mjs           # 全量校验：站点自身 + 故障注入
 - [婚恋数据溯源核查](https://dujeongil-galaxy.github.io/dating-data-factcheck/)
 - [哈韩的一个理由](https://dujeongil-galaxy.github.io/why-i-like-korea/)
 - [成都地铁 16 年](https://dujeongil-galaxy.github.io/chengdu-metro-16-years/)
+- [当 手写中文提醒 遇上 跨服IP争议](https://dujeongil-galaxy.github.io/cross-border-etiquette-report/)
 
 ### 站点入口
 
